@@ -1,3 +1,6 @@
+PRIMERA RAMA
+
+
 Mi nombre es Ghian Marco Escalante Cardenas 4 ciclo
 Mis habilidades en programación
 Ahora domino y comprendo un poco mas el Github
@@ -14,3 +17,4 @@ Conectar un pagina con mi base de datos
 Codigos de atomatizacion basicos en java
 Experiencia previa
 Proyectos en senati
+---------------------------------------------
